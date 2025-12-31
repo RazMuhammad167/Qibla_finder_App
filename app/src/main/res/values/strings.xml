@@ -1,0 +1,217 @@
+<resources>
+    <string name="app_name">Qibla finder App</string>
+
+    <string name="namesofAllah">أسماء الله الحسنى</string>
+    <string name="namesofAllahHadith">"إِنَّ لِلَّهِ تِسْعَةً وَتِسْعِينَ اسْمًا مِائَةً إِلا وَاحِدًا مَنْ أَحْصَاهَا دَخَلَ الْجَنَّةَ".</string>
+
+
+<!--    <string-array name="allah_names">-->
+       <!-- <item>الله, Allah, اللہ</item>
+        <item>اَلرَّحْمٰنُ, The Most Gracious, الرحمن</item>
+        <item>اَلرَّحِیْمُ, The Most Merciful, الرحیم</item>
+        <item>اَلْمَلِکُ, The Sovereign, الملک</item>
+        <item>اَلْقُدُّوْسُ, The Absolute Pure, القدوس</item>
+        <item>اَلسَّلَامُ, The Source of Peace, السلام</item>
+        <item>اَلْمُؤْمِنُ, The Infuser of Faith, المؤمن</item>
+        <item>اَلْمُھَیْمِنُ, The Preserver of Safety, المھیمن</item>
+        <item>اَلْعَزِیْزُ, The Almighty, العزيز</item>
+        <item>اَلْجَبَّارُ, The Compeller, الجبار</item>
+        <item>اَلْمُتَکَبِّرُ, The Supreme, المتكبر</item>
+        <item>اَلْخَالِقُ, The Creator, الخالق</item>
+        <item>اَلْبَارِیُ, The Evolver, الباری</item>
+        <item>اَلْمُصَوِّرُ, The Fashioner, المصور</item>
+        <item>اَلْغَفَّارُ, The Forgiving, الغفار</item>
+        <item>اَلْقَہَّارُ, The Subduer, القہار</item>
+        <item>اَلْوَھَابُ, The Supreme Bestower, الوہاب</item>
+        <item>اَلرَّزَّاقُ, The Provider, الرزاق</item>
+        <item>اَلْفَّتَّاحُ, The Supreme Solver, الفتاح</item>
+        <item>اَلْعَلِیْمُ, The All-Knowing, العلیم</item>
+        <item>اَلْقَابِضُ, The Withholder, القابض</item>
+        <item>اَلْبَاسِطُ, The Extender, الباسط</item>
+        <item>اَلْخَافِضُ, The Reducer, الخافض</item>
+        <item>اَلرَّافِعُ, The Exalter, الرافیع</item>
+        <item>اَلْمُعِزُّ, The Honourer, المعز</item>
+        <item>اَلْمُذِلُّ, The Dishonourer, المذل</item>
+        <item>اَلسَّمِیْعُ, The All-Hearing, السمیع</item>
+        <item>اَلْبَصِیْرُ, The All-Seeing, البصیر</item>
+        <item>اَلْحَکَمُ, The Impartial Judge, الحکم</item>
+        <item>اَلْعَدَلُ, The Utterly Just, العدل</item>
+        <item>اَلَّطِیْفُ, The Subtle, اللطیف</item>
+        <item>اَلْخَبِیْرُ, The All-Aware, الخبیر</item>
+        <item>اَلْحَلِیْمُ, The Forbearing, الحلیم</item>
+        <item>اَلْعَظْیْمُ, The Magnificent, العظیم</item>
+        <item>اَلْغَفُوْرُ, The Forgiving, الغفور</item>
+        <item>اَلشَّکُوْرُ, The Appreciative, الشکور</item>
+        <item>اَلْعَلِیُّ, The Most High, العلی</item>
+        <item>اَلْکَبِیْرُ, The Most Great, الکبیر</item>
+        <item>اَلْحَفِیْظُ, The Preserver, الحفیظ</item>
+        <item>اَلْمُقِیْتُ, The Sustainer, المقیت</item>
+        <item>اَلْحَسِیْبُ, The Reckoner, الحسیب</item>
+        <item>اَلْجَلِیْلُ, The Majestic, الجلیل</item>
+        <item>اَلْکَرِیْمُ, The Generous, الکریم</item>
+        <item>اَلرَّقِیبُ, The Watchful, الرقیب</item>
+        <item>اَلْمُجِیْبُ, The Responsive, المجیب</item>
+        <item>اَلْوَاسِعُ, The All-Encompassing, الواسع</item>
+        <item>اَلْحَکِیْمُ, The All-Wise, الحکیم</item>
+        <item>اَلْوَدُوْدُ, The Loving, الودود</item>
+        <item>اَلْمَجِیْدُ, The Illustrious, المجید</item>
+        <item>اَلْبَاعِثُ, The Infuser of New Life, الباعث</item>
+        <item>اَلشَّہِیْدُ, The All Observing Witness, الشهید</item>
+        <item>اَلْحَقُّ, The Absolute Truth, الحق</item>
+        <item>اَلْوَکِیْلُ, The Trustee, الوکیل</item>
+        <item>اَلْقَوِیُّ, The All-Strong, القوی</item>
+        <item>اَلْمَتِیْنُ, The Firm, المتین</item>
+        <item>اَلْوَلِیُّ, The Protecting Associate, الولی</item>
+        <item>اَلْحَمِیْدُ, The Praiseworthy, الحمید</item>
+        <item>اَلْمُحْصِیُّ, The Counter, المحصی</item>
+        <item>اَلْمُبْدِیُّ, The Originator, المبدي</item>
+        <item>اَلْمُعِیْدُ, The Restorer, المعید</item>
+        <item>اَلْمُحْیِی, The Giver of Life, المحیی</item>
+        <item>اَلْمُمِیْتُ, The Creator of Death, الممیت</item>
+        <item>اَلْحَیُّ, The Ever-Living, الحی</item>
+        <item>اَلْقَیُّوْمُ, The Sustainer, القیوم</item>
+        <item>اَلْوَاجِدُ, The Perceiver, الواجد</item>
+        <item>اَلْمَاجِدُ, The Illustrious, المجید</item>
+        <item>اَلْواحِدُ, The One, الواحد</item>
+        <item>اَلْاَحَدُ, The Unique, الاحد</item>
+        <item>اَلصَّمَدُ, The Eternal, الصمد</item>
+        <item>اَلْقَادِرُ, The Omnipotent, القادر</item>
+        <item>اَلْمُقْتَدِرُ, The Powerful, المقتدر</item>
+        <item>اَلْمُقَدِّمُ, The Expediter, المقدم</item>
+        <item>اَلْمُؤّخِّرُ, The Delayer, المؤخر</item>
+        <item>اَلْاَوَّلُ, The First, الاول</item>
+        <item>اَلآخِرُ, The Last, الآخر</item>
+        <item>اَلضَّاھِرُ, The Manifest, الظاہر</item>
+        <item>اَلْبَاطِنُ, The Hidden, الباطن</item>
+        <item>اَلْوَالِیُ, The Sole Governor, الولی</item>
+        <item>اَلْمُتَعَالُ, The Transcendent, المتعال</item>
+        <item>اَلْبَرُّ, The Source of All Goodness, البَرّ</item>
+        <item>اَلتَّوَّابُ, The Ever-Pardoning, التواب</item>
+        <item>اَلْمُنْتَقِمُ, The Avenger, المنتقم</item>
+        <item>اَلْعَفُوُّ, The Pardoner, العفو</item>
+        <item>اَلرَّءُوْفُ, The Compassionate, الرؤوف</item>
+        <item>مَالِکُ الْمُلْکِ, The Master of the Kingdom, مالک الملک</item>
+        <item>ذُولْجَلَالِ وَالْاِکْرَامِ, The Lord of Glory and Honour, ذوالجلال والإکرام</item>
+        <item>اَلْصَّبُوْرُ, The Patient, الصبور</item>
+    </string-array>-->
+
+
+<!--
+    <string-array name="Muhammad">
+        <item>مُحَمَّدٌ - The Praiseworthy - محمّد</item>
+        <item>أَحْمَدٌ - The Most Praiseworthy - احمد</item>
+        <item>حَامِدٌ - The Praiser - حامد</item>
+        <item>مَحمُودٌ - The Praised - محمود</item>
+        <item>قَاسِمٌ - The Distributor - قاسم</item>
+        <item>عَاقِبٌ - The Last - عاقب</item>
+        <item>فَاتِحٌ - The Opener - فاتح</item>
+        <item>شَاهِدٌ - The Witness - شاہد</item>
+        <item>حَاشِرٌ - The Gatherer - حاشر</item>
+        <item>رَشِيدٌ - The Rightly Guided - رشید</item>
+        <item>مَشهُودٌ - The Witnessed - مشہود</item>
+        <item>بَشِيرٌ - The Bringer of Good News - بشیر</item>
+        <item>نَزِيرٌ - The Warner - نذیر</item>
+        <item>دَاعٍ - The Caller - داعی</item>
+        <item>شَافٍ - The Healer - شافی</item>
+        <item>ھَادٍ - The Guide - ہادی</item>
+        <item>مَھدٍ - The Guided - مہدی</item>
+        <item>مَاحٍ - The Eraser - ماحی</item>
+        <item>مُنجٍ - The Savior - منجی</item>
+        <item>نَاهٍ - The Forbiddor - ناہی</item>
+        <item>رَسُولٌ - The Messenger - رسول</item>
+        <item>نَبِىٌ - The Prophet - نبی</item>
+        <item>اُمِّىٌ - The Unlettered - امّی</item>
+        <item>تِهَامِىٌ - The Tihama Native - تہامہ</item>
+        <item>هَاشَمِىٌ - The Hashemite - ہاشمی</item>
+        <item>اَبطَحِىٌ - The Abtahi - بطحی</item>
+        <item>عَزِيزٌ - The Mighty - عزیز</item>
+        <item>حَرِيصٌ عَلَيكُم - The Eager for Your Welfare - حریص علیکم</item>
+        <item>رَؤُف - The Kind - رؤوف</item>
+        <item>رَحِيمٌ - The Merciful - رحیم</item>
+        <item>طٰهٰ - The Mysterious Letters - طہ</item>
+        <item>مُجتَبىٰ - The Chosen - مجتبے</item>
+        <item>طٰسٓ - The Mysterious Letters - طس</item>
+        <item>مُرتَضیٰ - The Chosen One - مرتضی</item>
+        <item>حٰمٓ - The Mysterious Letters - حام</item>
+        <item>مُصطَفىٰ - The Selected - مصطفی</item>
+        <item>يٰسٓ - The Mysterious Letters - یس</item>
+        <item>اَولىٰ - The Foremost - اولی</item>
+        <item>مُزَّمِلٌ - The Enshrouded - مزمل</item>
+        <item>وَلِىٌ - The Protector - ولی</item>
+        <item>مُدَّثِّرٌ - The Cloaked - مدثر</item>
+        <item>مَتِينٌ - The Firm - متین</item>
+        <item>مُصَدِّقٌ - The Confirming - مصدق</item>
+        <item>طَيِّبٌ - The Pure - طیب</item>
+        <item>نَاصِرٌ - The Helper - ناصر</item>
+        <item>مَنصُورٌ - The Victorious - منصور</item>
+        <item>مِصبَاحٌ - The Lamp - مصباح</item>
+        <item>اٰمِرٌ - The Commander - آمر</item>
+        <item>حِجَازِىٌ - The Hijazi - حجاز</item>
+        <item>نَزَارِىٌ - The Nazarene - نذاری</item>
+        <item>قُرَیشِی - The Quraishi - قریشی</item>
+        <item>مُضَرِىٌ - The Mudarite - مدری</item>
+        <item>نَبِیُّ التَّوبَۃ - The Prophet of Repentance - نبی التوبہ</item>
+        <item>حَافِظٌ - The Preserver - حافظ</item>
+        <item>كَامِلٌ - The Perfect - کامل</item>
+        <item>صَادِقٌ - The Truthful - صادق</item>
+        <item>اَمِينٌ - The Trustworthy - امین</item>
+        <item>عَبدُاللّٰه - The Servant of Allah - عبداللہ</item>
+        <item>كَلِيمُ اللّٰه - The Speaks with Allah - کلیم اللہ</item>
+        <item>حَبِیبُ اللہ - The Beloved of Allah - حبیب اللہ</item>
+        <item>نَجِيُّ اللہ - The Confidential Advisor of Allah - نجی اللہ</item>
+        <item>صَفِیُّ اللہ - The Pure of Allah - صفی اللہ</item>
+        <item>خَاتِمُ الانَبِيآء - The Seal of the Prophets - خاتم الانبیاء</item>
+        <item>حَسِيبٌ - The Reckoner - حسیب</item>
+        <item>مُجِيبٌ - The Responsive - مجیب</item>
+        <item>شَكُورٌ - The Appreciative - شکور</item>
+        <item>مُقتَصِدٌ - The Just - مقتصد</item>
+        <item>رَسُولُ الرَّحمَةِ - The Messenger of Mercy - رسول الرحمت</item>
+        <item>قَوِىٌ - The Strong - قوی</item>
+        <item>حَفِىٌ - The Protective - حفی</item>
+        <item>مَامُونٌ - The Trusted - مامون</item>
+        <item>مَعلُومٌ - The Known - معلوم</item>
+        <item>حَقٌ - The Truth - حق</item>
+        <item>مُبِينٌ - The Clear - مبین</item>
+        <item>مُطِيعٌ - The Obedient - مطیع</item>
+        <item>اَوَّلٌ - The First - اول</item>
+        <item>اٰخِرٌ - The Last - آخِر</item>
+        <item>ظَاهِرٌ - The Manifest - ظاہر</item>
+        <item>بَاطِنٌ - The Hidden - باطن</item>
+        <item>يَتِيمٌ - The Orphan - یتیم</item>
+        <item>كَرِيمٌ - The Generous - کریم</item>
+        <item>حَكِيمٌ - The Wise - حکیم</item>
+        <item>سَيِّدٌ - The Master - سید</item>
+        <item>سِرَاجٌ - The Lamp - سراج</item>
+        <item>مُنِيرٌ - The Illuminator - منیر</item>
+        <item>مُحَرَّمٌ - The Sacred - محرم</item>
+        <item>مُكَرَّمٌ - The Honorable - مکرّم</item>
+        <item>مُبَشِرٌ - The Bearer of Glad Tidings - مبشیر</item>
+        <item>مُزَكِّرٌ - The Admonisher - مذکر</item>
+        <item>مُطَهَّرٌ - The Purified - مطہر</item>
+        <item>قَريِبٌ - The Near - قریب</item>
+        <item>خَلِيلٌ - The Intimate Friend - خلیل</item>
+        <item>مَدعُوٌ - The Invited - مدعو</item>
+        <item>جَوَّادٌ - The Generous - جواد</item>
+        <item>خَاتِمٌ - The Seal - خاتم</item>
+        <item>عَادِلٌ - The Just - عادل</item>
+        <item>شَھِیر - The Famous - شہیر</item>
+        <item>شَھِید - The Martyr - شہید</item>
+        <item>رَسُولُ اللّٰهِ - The Messenger of Allah - رسول اللہ</item>
+        <item>قَائِدٌ - The Leader - قائد</item>
+        <item>مَكَّةِ - The Meccan - مکّہ</item>
+        <item>خَادِمٌ - The Servant - خادم</item>
+        <item>رَحْمَۃٌ - The Mercy - رحمت</item>
+        <item>مُبَارَكٌ - The Blessed - مبارک</item>
+        <item>مُجَاهِدٌ - The Striver - مجاہد</item>
+        <item>عَصْرَی - The Time - عصری</item>
+        <item>حَجَاج - The Pilgrim - حجاج</item>
+        <item>مُحْتَسِبٌ - The Accountable - محتسب</item>
+        <item>خَافِضٌ - The One Who Lowers - خافض</item>
+        <item>سَامِعٌ - The Hearer - سمیع</item>
+        <item>قَارِئٌ - The Reader - قارئ</item>
+    </string-array>-->
+
+
+</resources>
+
+
